@@ -29,4 +29,5 @@ export default function Document() {
       </body>
     </Html>
   );
+  //seo - searching engine optimization uchun SEO (Search Engine Optimization) bu saytni Google, Naver kabi qidiruv tizimlarida yuqoriroq chiqadigan qilib sozlash.
 }

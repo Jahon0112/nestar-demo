@@ -4,6 +4,7 @@ import { CssBaseline } from "@mui/material";
 // @ts-ignore
 import { light } from "../scss/MaterialTheme";
 import { useState } from "react";
+//import "";
 
 export default function App({ Component, pageProps }: AppProps) {
   // @ts-ignore
@@ -16,4 +17,6 @@ export default function App({ Component, pageProps }: AppProps) {
       <Component {...pageProps} />
     </ThemeProvider>
   );
+  //material ui itegration uchun Material UI (MUI) integration bu tayyor dizaynli React komponentlari kutubxonasini (tugma, forma, kartochka va boshqalar) loyihaga ulash.
+  //global integration uchun
 }
