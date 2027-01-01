@@ -122,6 +122,30 @@
             }
           }
         }
+        .card-img {
+          position: relative;
+          width: 100%;
+          height: 203px;
+          flex-shrink: 0;
+          background-size: 100% 100%;
+          background-repeat: no-repeat;
+          border-radius: 12px 12px 0px 0px;
+          cursor: pointer;
+          div {
+            position: absolute;
+            padding: 8px 12px;
+            left: 12px;
+            bottom: 12px;
+            border-radius: 6px;
+            background: #fff;
+            color: #181a20;
+            font-family: $font;
+            font-size: 15px;
+            font-style: normal;
+            font-weight: 600;
+            line-height: normal;
+          }
+        }
         .card-box {
           position: relative;
           margin-top: 64px;
