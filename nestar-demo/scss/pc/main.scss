@@ -1,14 +1,9 @@
-// IMPORTS
+/** IMPORTS **/
+@import "/scss/variables.scss";
 
-@import "../variables.scss";
-@import "./general.scss";
-@import "./homepage/homepage.scss";
-@import "./property/property.scss";
-@import "./property/detail.scss";
-@import "./agent/agent.scss";
-@import "./community/community.scss";
-@import "./cs/cs.scss";
-@import "./mypage/mypage.scss";
+@import "/scss/pc/homepage/homepage.scss";
+@import "/scss/pc/property/property.scss";
+@import "/scss/pc/property/detail.scss";
 
 #pc-wrap {
   #top {
@@ -59,6 +54,28 @@
             display: flex;
             flex-direction: row;
             justify-content: flex-end;
+            .join-box {
+              width: 184px;
+              height: 47px;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              border-radius: 60px;
+              border: 1px solid #ffffff;
+              cursor: pointer;
+              svg {
+                color: #ffffff;
+                margin-right: 10px;
+              }
+              span {
+                font-family: $font;
+                font-size: 14px;
+                font-style: normal;
+                font-weight: 600;
+                line-height: normal;
+                color: #ffffff;
+              }
+            }
             .login-user {
               img {
                 width: 42px;
@@ -72,7 +89,6 @@
       }
     }
   }
-
   .header-main {
     position: relative;
     width: 100%;
@@ -81,27 +97,25 @@
     background-size: cover;
     .container {
       position: relative;
-      margin-top: auto;
-      margin-bottom: 60px;
+      margin-top: 20px;
       flex-direction: column;
       align-items: center;
       .search-box {
         position: relative;
+        margin-top: 615px;
         padding: 16px 29px;
-        max-width: 1094px;
+        width: 1094px;
         height: 96px;
         display: flex;
         flex-direction: row;
         justify-content: space-between;
         background: rgba(255, 255, 255, 0.28);
         border-radius: 12px;
-        gap: 10px;
         .select-box {
           width: 712px;
           display: flex;
           flex-direction: row;
           justify-content: space-between;
-
           .box {
             padding: 24px 22px;
             width: 213px;
@@ -133,7 +147,6 @@
           display: flex;
           flex-direction: row;
           align-items: center;
-          justify-content: space-between;
           .advanced-filter {
             display: flex;
             flex-direction: row;
@@ -145,8 +158,6 @@
               cursor: pointer;
             }
             span {
-              margin-left: 10px;
-
               color: #fff;
               font-family: $font;
               font-size: 20px;
@@ -166,6 +177,152 @@
             border-radius: 55px;
             background: #f17742;
             cursor: pointer;
+            svg {
+              width: 20px;
+              height: 20px;
+              color: #ffffff;
+            }
+          }
+        }
+        .filter-location {
+          position: absolute;
+          padding: 40px 60px;
+          width: 1094px;
+          min-height: 120px;
+          height: auto;
+          top: 96px;
+          right: 0px;
+          display: flex;
+          flex-direction: row;
+          flex-wrap: wrap;
+          gap: 40px;
+          visibility: hidden;
+          border-radius: 12px;
+          background: #ffffff;
+          box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+          box-sizing: border-box;
+          z-index: 2;
+          &.on {
+            visibility: visible;
+            transition: 0.2s ease-out;
+            background: #fffdfd;
+          }
+          div {
+            width: 295px;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            img {
+              width: 122px;
+              height: 85px;
+              border-radius: 15px;
+              cursor: pointer;
+            }
+            span {
+              margin-left: 22px;
+              color: #181a20;
+              font-family: $font;
+              font-size: 20px;
+              font-style: normal;
+              font-weight: 400;
+              line-height: 26px;
+              cursor: pointer;
+              text-transform: capitalize;
+            }
+            label {
+              line-height: 13px;
+            }
+          }
+        }
+        .filter-type {
+          position: absolute;
+          padding: 50px;
+          width: 1094px;
+          min-height: 120px;
+          height: auto;
+          top: 96px;
+          right: 0px;
+          display: flex;
+          flex-direction: row;
+          justify-content: space-between;
+          visibility: hidden;
+          border-radius: 12px;
+          background: #fff;
+          box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+          box-sizing: border-box;
+          z-index: 1;
+          &.on {
+            visibility: visible;
+            transition: 0.2s ease-out;
+            background: #fffdfd;
+          }
+          div {
+            position: relative;
+            width: 272px;
+            height: 168px;
+            border-radius: 15px;
+            cursor: pointer;
+            background-size: cover;
+            span {
+              position: absolute;
+              top: 13px;
+              right: 12px;
+              padding: 1px 5px 5px 5px;
+              border-radius: 2px 2px 0px 0px;
+              font-family: $font;
+              font-size: 20px;
+              font-style: normal;
+              font-weight: 700;
+              line-height: 26px;
+              background: linear-gradient(
+                180deg,
+                #fff 0%,
+                rgba(255, 255, 255, 0) 100%
+              );
+              text-transform: capitalize;
+            }
+          }
+        }
+        .filter-rooms {
+          position: absolute;
+          padding: 10px 92px;
+          width: 1094px;
+          min-height: 120px;
+          height: auto;
+          top: 96px;
+          right: 0px;
+          display: flex;
+          flex-direction: row;
+          justify-content: space-between;
+          align-items: center;
+          visibility: hidden;
+          border-radius: 12px;
+          background: #fff;
+          box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+          box-sizing: border-box;
+          z-index: 1;
+          &.on {
+            visibility: visible;
+            transition: 0.2s ease-out;
+            background: #fffdfd;
+          }
+          span {
+            display: flex;
+            align-items: center;
+            padding: 10px 30px;
+            border: 1px solid #fffdfd;
+            color: #181a20;
+            font-family: $font;
+            font-size: 20px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 26px;
+            cursor: pointer;
+            &:hover {
+              border-radius: 5px;
+              border: 1px solid #b9b9b9;
+              box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+            }
           }
         }
       }
@@ -179,6 +336,9 @@
     flex-direction: row;
     justify-content: center;
     background: black;
+    &.auth {
+      height: 300px;
+    }
     .container {
       margin-top: 175px;
       strong {
@@ -201,7 +361,6 @@
       }
     }
   }
-
   #footer {
     position: relative;
     padding: 60px 0px 18px 0px;
