@@ -4,6 +4,8 @@ import { CssBaseline } from "@mui/material";
 // @ts-ignore
 import { light } from "../scss/MaterialTheme";
 import { useState } from "react";
+import { ApolloProvider } from "@apollo/client/react/context/ApolloProvider";
+import client from "@/apollo/client";
 //@ts-ignore
 import "../scss/app.scss";
 //@ts-ignore
@@ -17,10 +19,12 @@ export default function App({ Component, pageProps }: AppProps) {
 
   // Socket.io, Redux, Mui ...
   return (
-    <ThemeProvider theme={theme}>
-      <CssBaseline />
-      <Component {...pageProps} />
-    </ThemeProvider>
+    <ApolloProvider client={client}>
+      <ThemeProvider theme={theme}>
+        <CssBaseline />
+        <Component {...pageProps} />
+      </ThemeProvider>
+    </ApolloProvider>
   );
   //material ui itegration uchun Material UI (MUI) integration bu tayyor dizaynli React komponentlari kutubxonasini (tugma, forma, kartochka va boshqalar) loyihaga ulash.
   //global integration uchun
